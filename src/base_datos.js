@@ -1,0 +1,22 @@
+export let baseDatos = [
+    { id: 1,  nombreActivo: 'Computadora de Escritorio', ubicacion: 'Oficina Central',     estado: 'Operativo' },
+    { id: 2,  nombreActivo: 'Laptop Lenovo',            ubicacion: 'Departamento Ventas', estado: 'Operativo' },
+    { id: 3,  nombreActivo: 'Monitor 24"',              ubicacion: 'Oficina Central',     estado: 'Operativo' },
+    { id: 4,  nombreActivo: 'Televisor 42"',           ubicacion: 'Sala de Reuniones',   estado: 'Operativo' },
+    { id: 5,  nombreActivo: 'Impresora Láser',         ubicacion: 'Recepción',           estado: 'En mantenimiento' },
+    { id: 6,  nombreActivo: 'Router Cisco',            ubicacion: 'Sala de servidores',  estado: 'Operativo' },
+    { id: 7,  nombreActivo: 'Switch 24 puertos',       ubicacion: 'Sala de servidores',  estado: 'Operativo' },
+    { id: 8,  nombreActivo: 'Proyector Epson',         ubicacion: 'Sala de Reuniones',   estado: 'En reparación' },
+    { id: 9,  nombreActivo: 'Servidor Dell',           ubicacion: 'Sala de servidores',  estado: 'Operativo' },
+    { id: 10, nombreActivo: 'Scanner Fujitsu',         ubicacion: 'Departamento Administración', estado: 'Operativo' },
+    { id: 11, nombreActivo: 'Teléfono IP',             ubicacion: 'Oficina Central',     estado: 'Operativo' },
+    { id: 12, nombreActivo: 'Teclado Mecánico',        ubicacion: 'Departamento Desarrollo', estado: 'Operativo' },
+    { id: 13, nombreActivo: 'Mouse Óptico',            ubicacion: 'Departamento Soporte', estado: 'Operativo' },
+    { id: 14, nombreActivo: 'UPS 1500VA',              ubicacion: 'Sala de servidores',  estado: 'Operativo' },
+    { id: 15, nombreActivo: 'Aire Acondicionado',      ubicacion: 'Oficina Central',     estado: 'Mantenimiento' },
+    { id: 16, nombreActivo: 'Estación de Trabajo',     ubicacion: 'Departamento Diseño',  estado: 'Operativo' },
+    { id: 17, nombreActivo: 'Tablet Samsung',          ubicacion: 'Departamento Comercial', estado: 'En almacén' },
+    { id: 18, nombreActivo: 'Cámara de Seguridad',     ubicacion: 'Recepción',           estado: 'Operativo' },
+    { id: 19, nombreActivo: 'Proyector Portátil',      ubicacion: 'Ambiente tics',       estado: 'En uso' },
+    { id: 20, nombreActivo: 'Impresora 3D',            ubicacion: 'Laboratorio',         estado: 'En reparación' }
+];
